@@ -27,7 +27,6 @@ Link to Database: [dbdiagram]
 | column name        | data type | details               |
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
-| liked | boolean | |
 | user_id | integer | not null, foreign key |
 | post_id | integer | not null, foreign key |
 
