@@ -8,8 +8,7 @@ Link to Database: [dbdiagram]
 | username           | string    | not null, unique
 | email              | string    | not null, unique      |
 | hashed_password    | string    | not null              |
-| first_name         | string    | not null              |
-| last_name          | string    | not null              |
+| full_name          | string    | not null              |
 | profile_pic        | string    | not null              |
 
 # Posts
