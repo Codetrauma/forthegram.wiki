@@ -45,3 +45,30 @@ Acceptance Criteria
 D: I want to be able to delete comments I've made
 
   * On comments the session user has created a delete or X button appears to delete their comment
+
+
+# Likes
+
+## As a logged in user...
+
+C: I want to be able to like a post
+
+  * A user can click a heart under a post and the heart will fill in indicating the post was liked
+
+R: I want to be able to see all of my liked posts
+
+  * A user can see all of their liked posts in their profile
+
+U: I want to be able to unlike posts if I want to
+
+  * A user can click a liked posts heart to remove their like
+
+# Search
+
+## As a logged in user...
+
+R: I want to be able to search for other users so that I can follow them
+
+  * A user can type usernames into a search bar and get back relevant results
+
+
