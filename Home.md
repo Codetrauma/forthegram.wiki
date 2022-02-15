@@ -1,4 +1,5 @@
-Welcome to the forthegram wiki!
+ForTheGram, a project inspired by [Instagram], is a platform that allows users to upload pictures they've taken
+or created for their friends and family to see.
 
 ## [Feature List]
 
