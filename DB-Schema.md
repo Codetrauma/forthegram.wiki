@@ -46,4 +46,11 @@ Link to Database: [dbdiagram]
 | user_id | integer | not null, foreign key |
 | post_id | integer | not null, foreign key |
 
+# Followers
+| column name        | data type | details               |
+| ------------------ | --------- | --------------------- |
+| id                 | integer   | not null, primary key |
+| user_id | integer | not null, foreign key |
+| follower | integer | not null, foreign key |
+
 [dbdiagram]: https://dbdiagram.io/d/61da17a8f8370f0a2ee712dc
