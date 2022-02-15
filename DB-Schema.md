@@ -17,7 +17,7 @@ Link to Database: [dbdiagram]
 | column name        | data type | details               |
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
-| user_id   | int | not null
+| user_id   | int | not null, foreign key |
 | caption | text | |
 
 # Post_likes
@@ -25,8 +25,8 @@ Link to Database: [dbdiagram]
 | column name        | data type | details               |
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
-| user_id | integer | not null |
-| post_id | integer | not null |
+| user_id | integer | not null, foreign key |
+| post_id | integer | not null, foreign key |
 
 # Photos
 
@@ -34,6 +34,16 @@ Link to Database: [dbdiagram]
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
 | photo              | string    | not null              |
-| post_id            | integer   | not null  |
+| post_id            | integer   | not null, foreign key  |
+
+
+# Comments 
+
+| column name        | data type | details               |
+| ------------------ | --------- | --------------------- |
+| id                 | integer   | not null, primary key |
+| comment           | text | not null |
+| user_id | integer | not null, foreign key |
+| post_id | integer | not null, foreign key |
 
 [dbdiagram]: https://dbdiagram.io/d/61da17a8f8370f0a2ee712dc
