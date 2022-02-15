@@ -17,6 +17,7 @@ GET /api/posts
 POST /api/posts
 PUT /api/posts/:postId
 DELETE /api/posts/:postId
+```
 
 # /comments
 
@@ -27,6 +28,7 @@ GET /api/comments
 POST /api/comments
 PUT /api/comments/:commentId
 DELETE /api/comments/:commentId
+```
 
 # /photos
 
