@@ -18,5 +18,6 @@ Link to Database: [dbdiagram]
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
 | user_id   | int | not null
+| caption | text | |
 
 [dbdiagram]: https://dbdiagram.io/d/61da17a8f8370f0a2ee712dc
