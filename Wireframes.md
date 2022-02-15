@@ -1,10 +1,3 @@
 # Login
 
-[Login]
-
-
-
-
-
-
-[Login]: https://ibb.co/dBy94Y3
+![](https://ibb.co/dBy94Y3)
