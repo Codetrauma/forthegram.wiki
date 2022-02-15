@@ -31,3 +31,5 @@ Routes that return an HTML page that the user can interact with
 [Frontend Routes]: https://github.com/JTannerShaw/forthegram/wiki/Frontend-Routes
 
 [API Documentation]: https://github.com/JTannerShaw/forthegram/wiki/API-Documentation
+
+[Instagram]: https://instagram.com
