@@ -20,6 +20,10 @@ U: I want to be able to change the description/caption on posts I've created
   * Users can see an edit button on their posts
   * When logged in a user can edit the description/caption of a post they've created
 
+D: I want to be able to delete my own posts if I want to.
+
+  * A button will display on posts the user has created to delete their posts.
+
 # Comments
 
 ## As a logged in user...
