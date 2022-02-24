@@ -14,13 +14,13 @@
 # Comments
 
 * Logged in users can see their own comments
-* Logged in users can comment on their own posts or people they follow
+* Logged in users can comment on their own posts of other people
 * Logged in users can edit their own comments
 * Logged in users can delete their comments
 
 # Likes
 
-* Logged in users can like and unlike their own posts or posts of their followers
+* Logged in users can like and unlike their own posts or posts of other people
 
 # Profile
 
