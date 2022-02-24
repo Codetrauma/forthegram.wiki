@@ -4,7 +4,7 @@
 * Logged in users can see a display of their posts and posts of people they follow
 * If user is not logged in, they cannot see anything else
 
-# Photos
+# Posts/Photos
 
 * Logged in users can see their own photos/posts
 * Logged in users can create posts with photos they want to upload with a caption
