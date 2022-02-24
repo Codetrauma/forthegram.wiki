@@ -63,12 +63,12 @@ U: I want to be able to unlike posts if I want to
 
   * A user can click a liked posts heart to remove their like
 
-# Search
+# Follow
 
 ## As a logged in user...
 
-R: I want to be able to search for other users so that I can follow them
+R: I want to be able to follow/unfollow users when I'm on their profile
 
-  * A user can type usernames into a search bar and get back relevant results
+  * A user can go to another users profile and click a button to follow or unfollow them.
 
 
