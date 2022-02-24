@@ -63,6 +63,19 @@ U: I want to be able to unlike posts if I want to
 
   * A user can click a liked posts heart to remove their like
 
+# User Profiles
+
+## As a logged in user...
+
+R: I want to be able to click on a username or profile picture of myself or another user and be taken to their profile and see all of their posts.
+
+  * A user can click a username/picture and be taken to the profile of the user 
+
+U: I want to be able to edit my name or description in my profile.
+
+  * A user can go to their profile and click a button to display a form to edit their profile.
+
+
 # Follow
 
 ## As a logged in user...
