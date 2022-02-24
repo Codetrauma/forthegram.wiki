@@ -39,6 +39,11 @@ POST /api/photos/:photoId
 DELETE /api/photos/:photoId
 ```
 
+# Likes
+GET /api/likes/
+POST /api/likes/:postId
+DELETE /api/likes/:postId
+
 # /followers
 
 ```
